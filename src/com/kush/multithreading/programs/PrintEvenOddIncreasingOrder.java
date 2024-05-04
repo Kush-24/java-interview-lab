@@ -4,7 +4,7 @@ public class PrintEvenOddIncreasingOrder {
 	int counter=1;
 	private static final int LIMIT;
 	
-	static{
+	static {
 		LIMIT=20;
 	}
 	
