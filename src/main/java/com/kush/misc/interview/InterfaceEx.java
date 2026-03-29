@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 interface InterfaceExample {
     int a = 90; //need to assign

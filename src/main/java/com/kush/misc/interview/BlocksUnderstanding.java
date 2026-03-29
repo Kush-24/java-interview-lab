@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 /*
  Static block is used to initializing the static var.

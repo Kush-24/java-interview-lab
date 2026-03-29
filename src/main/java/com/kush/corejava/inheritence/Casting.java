@@ -1,4 +1,4 @@
-package com.kush.inheritence;
+package com.kush.corejava.inheritence;
 /*
  * Casting is the process of making a variable behaves as a variable of another type.
  * Casting an object from a sub class to a super class doesn�t require an explicit cast.(automatically done by the compiler)

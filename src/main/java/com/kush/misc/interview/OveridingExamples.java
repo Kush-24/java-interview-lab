@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 import java.io.IOException;
 

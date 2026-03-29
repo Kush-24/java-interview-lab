@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 class ParentClass {
     //JVM creates Single Object for Parent in child Object Creation.

@@ -1,4 +1,4 @@
-package com.kush.serializable;
+package com.kush.corejava.serializable;
 /*//Serialization is marker interface used in java to give run time object info to JVM.
  *
  *  Serialization in Java is the process of converting an object into a stream of bytes,

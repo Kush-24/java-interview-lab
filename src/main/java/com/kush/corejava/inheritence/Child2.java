@@ -1,4 +1,4 @@
-package com.kush.inheritence;
+package com.kush.corejava.inheritence;
 
 /* Why binding of static, final and private methods is always a static binding? 
      Static binding is better performance wise (no extra overhead is required).

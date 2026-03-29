@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 public class ClassTotalObjects {
     static int objNumber = 0;
@@ -15,7 +15,7 @@ public class ClassTotalObjects {
         return getClass().getName() + "@" + Integer.toHexString(hashCode());
     }
 	 */
-        System.out.println(ClassTotalObjects.this); //com.kush.interview.ClassTotalObjects@24d46ca6
+        System.out.println(ClassTotalObjects.this); //com.kush.misc.interview.ClassTotalObjects@24d46ca6
         System.out.println(ClassTotalObjects.objNumber);
     }
 

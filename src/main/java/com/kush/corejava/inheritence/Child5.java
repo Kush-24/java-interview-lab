@@ -1,4 +1,4 @@
-package com.kush.inheritence;
+package com.kush.corejava.inheritence;
 
 
 class Parent5 {

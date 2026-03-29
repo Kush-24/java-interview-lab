@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 /*  DIAMOND PROBLEM:
  * While using multiple inheritance with interfaces in Java when a class implements multiple interfaces,

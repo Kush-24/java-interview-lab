@@ -1,4 +1,4 @@
-package com.kush.string;
+package com.kush.corejava.string;
 
 class zeroNotAllowedExp extends Exception {
 

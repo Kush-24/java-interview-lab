@@ -1,4 +1,4 @@
-package com.kush.equals;
+package com.kush.corejava.equals;
 
 import java.util.HashMap;
 

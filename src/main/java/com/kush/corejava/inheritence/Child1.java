@@ -1,4 +1,4 @@
-package com.kush.inheritence;
+package com.kush.corejava.inheritence;
 
 /* This is called Dynamic binding.
  * In Dynamic binding compiler doesn�t decide the method to be called.

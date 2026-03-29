@@ -1,4 +1,4 @@
-package com.kush.equals;
+package com.kush.corejava.equals;
 
 class Student {
     private int id;

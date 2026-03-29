@@ -1,4 +1,4 @@
-package com.kush.wc;
+package com.kush.misc.wc;
 
 public class Main {
     /*

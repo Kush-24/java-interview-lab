@@ -1,4 +1,4 @@
-package com.kush.string;
+package com.kush.corejava.string;
 
 import java.util.ArrayList;
 

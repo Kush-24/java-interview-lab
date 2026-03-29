@@ -1,4 +1,4 @@
-package com.kush.serializable;
+package com.kush.corejava.serializable;
 
 import java.io.*;
 

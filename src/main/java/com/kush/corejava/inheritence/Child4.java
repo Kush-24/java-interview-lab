@@ -1,4 +1,4 @@
-package com.kush.inheritence;
+package com.kush.corejava.inheritence;
 
 // we can't overide static, final and private methods. if we do compilation error.
 class Parent4 {

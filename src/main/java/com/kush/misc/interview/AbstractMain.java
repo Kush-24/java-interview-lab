@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 abstract class AbstractClass {
     // we can write main method inside the abstract class bcz static method don't need

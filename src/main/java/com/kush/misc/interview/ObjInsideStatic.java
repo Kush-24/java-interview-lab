@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 public class ObjInsideStatic {
     static ObjInsideStatic obj;

@@ -1,4 +1,4 @@
-package com.kush.interview;
+package com.kush.misc.interview;
 
 // public is not mandatory here like classes
 public interface TestingInterface {

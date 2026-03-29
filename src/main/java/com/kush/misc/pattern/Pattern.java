@@ -1,4 +1,4 @@
-package com.kush.pattern;
+package com.kush.misc.pattern;
 
 public class Pattern {
 

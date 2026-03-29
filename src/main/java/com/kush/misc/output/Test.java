@@ -1,4 +1,4 @@
-package com.kush.output;
+package com.kush.misc.output;
 
 public class Test {
     public static void main(String[] args) {
