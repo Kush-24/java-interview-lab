@@ -1,14 +1,14 @@
-package com.kush.objectsorting;
+package com.kush.collections.objectsorting;
 
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.ArrayList;
 
 public class SortWithComparable {
-//Sort an Employee Object list first by salary and if salaries are equal,
+    //Sort an Employee Object list first by salary and if salaries are equal,
 // then by name if duplicates.
-	public static void main(String[] args) {
-		List<Student1> list = new ArrayList<>();
+    public static void main(String[] args) {
+        List<Student1> list = new ArrayList<>();
         list.add(new Student1(1, 98, "kush"));
         list.add(new Student1(2, 98, "john"));
         list.add(new Student1(3, 95, "alice"));
@@ -19,7 +19,7 @@ public class SortWithComparable {
         for (Student1 student : list) {
             System.out.println(student.getId() + ": " + student.getSalary() + " - " + student.getName());
         }
-	}
+    }
 
 }
 

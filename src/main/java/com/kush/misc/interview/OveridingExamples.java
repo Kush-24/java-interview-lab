@@ -3,9 +3,9 @@ package com.kush.interview;
 import java.io.IOException;
 
 class Parent2 {
-	public void method() throws IOException {
-		System.out.println("parent");
-	}
+    public void method() throws IOException {
+        System.out.println("parent");
+    }
 }
 /*
 The Parent2 class has a method method() that declares it throws an IOException.
@@ -17,35 +17,35 @@ throws IOException and not a more general Exception
 */
 
 class SubClass extends Parent2 {
-	@Override
-	// public void method() throws Exception{
-	// we can't increase the throws class in child class as per parent.
-	//either it should be same or less in exception class. 
-	public void method() throws IOException {
-		System.out.println("child");
-	}
+    @Override
+    // public void method() throws Exception{
+    // we can't increase the throws class in child class as per parent.
+    //either it should be same or less in exception class.
+    public void method() throws IOException {
+        System.out.println("child");
+    }
 }
 
 public class OveridingExamples {
-	public static void main(String[] args) {
-		try {
-			Parent2 p2 = new SubClass();
-			p2.method();
+    public static void main(String[] args) {
+        try {
+            Parent2 p2 = new SubClass();
+            p2.method();
 
-		} catch (IOException e) {
-			e.printStackTrace();
-		} finally {
-		}
+        } catch (IOException e) {
+            e.printStackTrace();
+        } finally {
+        }
 
-		// without catch also we can write. {try-finally}
-		try {
-			System.out.println("Inside try block");
-			int result = 10 / 0; // This will throw an ArithmeticException
-			System.out.println("Result: " + result); // This line won't be executed
-		} finally {
-			System.out.println("Inside finally block");
-		}
+        // without catch also we can write. {try-finally}
+        try {
+            System.out.println("Inside try block");
+            int result = 10 / 0; // This will throw an ArithmeticException
+            System.out.println("Result: " + result); // This line won't be executed
+        } finally {
+            System.out.println("Inside finally block");
+        }
 
-	}
+    }
 
 }

@@ -15,52 +15,52 @@ import java.util.ArrayList;
 
 //class should be final so it can't be inherited
 public final class ImmutableClass {
-	
- private final String countryName; //fields should be private and final
- private final ArrayList<String> listOfStates; //so it can't be accessible and changable. 
 
- public ImmutableClass(String countryName, ArrayList<String> listOfStates) {
-  super();
-  this.countryName = countryName;
-  
-  // Creating deep copy for mutable object
-  ArrayList<String> tempList = new ArrayList<String>();
+    private final String countryName; //fields should be private and final
+    private final ArrayList<String> listOfStates; //so it can't be accessible and changable.
 
-  for (int i = 0; i < listOfStates.size(); i++) {
-   tempList.add(listOfStates.get(i));
-  }
-  this.listOfStates = tempList;
- }
+    public ImmutableClass(String countryName, ArrayList<String> listOfStates) {
+        super();
+        this.countryName = countryName;
 
- public String getCountryName() {
-  // Do not need to do cloning as it is immutable object
-  return countryName;
- }
+        // Creating deep copy for mutable object
+        ArrayList<String> tempList = new ArrayList<String>();
 
- @SuppressWarnings("unchecked")
-public ArrayList<String> getListOfStates() {
-     // Returning cloned object 
-  return (ArrayList<String>) listOfStates.clone();
- }
- 
- //setters are not required. 
- 
-	public static void main(String args[]) {
-		ArrayList<String> listOfStates = new ArrayList<String>();
-		listOfStates.add("Madhya Pradesh");
-		listOfStates.add("Maharastra");
-		listOfStates.add("Gujrat");
+        for (int i = 0; i < listOfStates.size(); i++) {
+            tempList.add(listOfStates.get(i));
+        }
+        this.listOfStates = tempList;
+    }
 
-		ImmutableClass country = new ImmutableClass("India", listOfStates);
-		System.out.println("Country : " + country.getCountryName());
-		System.out.println("List of states : " + country.getListOfStates());
-		// It will be not change the list as its immutable
-		country.getListOfStates().add("Kerala");
-		// If we won't use deep cloning , it will add to the list of the class. 
-		listOfStates.add("Rajasthan");
-		System.out.println("Updated List of states : " + country.getListOfStates());
+    public String getCountryName() {
+        // Do not need to do cloning as it is immutable object
+        return countryName;
+    }
 
-	}
+    @SuppressWarnings("unchecked")
+    public ArrayList<String> getListOfStates() {
+        // Returning cloned object
+        return (ArrayList<String>) listOfStates.clone();
+    }
+
+    //setters are not required.
+
+    public static void main(String args[]) {
+        ArrayList<String> listOfStates = new ArrayList<String>();
+        listOfStates.add("Madhya Pradesh");
+        listOfStates.add("Maharastra");
+        listOfStates.add("Gujrat");
+
+        ImmutableClass country = new ImmutableClass("India", listOfStates);
+        System.out.println("Country : " + country.getCountryName());
+        System.out.println("List of states : " + country.getListOfStates());
+        // It will be not change the list as its immutable
+        country.getListOfStates().add("Kerala");
+        // If we won't use deep cloning , it will add to the list of the class.
+        listOfStates.add("Rajasthan");
+        System.out.println("Updated List of states : " + country.getListOfStates());
+
+    }
 }
 
 

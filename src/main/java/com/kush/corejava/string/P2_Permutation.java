@@ -1,21 +1,22 @@
 package com.kush.string;
 
-import java.util.*;
+import java.util.HashMap;
+import java.util.Map;
 
 public class P2_Permutation {
-	//Given two strings, write a method to decide,if one is a permutation of the other.
-	public static void main(String[] args) {
-		 String str1 = "listen";
-	        String str2 = "silent";
-	        System.out.println("Are '" + str1 + "' and '" + str2 + "' permutations? " + arePermutations(str1, str2)); // Output: true
+    //Given two strings, write a method to decide,if one is a permutation of the other.
+    public static void main(String[] args) {
+        String str1 = "listen";
+        String str2 = "silent";
+        System.out.println("Are '" + str1 + "' and '" + str2 + "' permutations? " + arePermutations(str1, str2)); // Output: true
 
-	        String str3 = "hello";
-	        String str4 = "world";
-	        System.out.println("Are '" + str3 + "' and '" + str4 + "' permutations? " + arePermutations(str3, str4)); // Output: false
-		
-	}
-	
-	public static boolean arePermutations(String str1, String str2) {
+        String str3 = "hello";
+        String str4 = "world";
+        System.out.println("Are '" + str3 + "' and '" + str4 + "' permutations? " + arePermutations(str3, str4)); // Output: false
+
+    }
+
+    public static boolean arePermutations(String str1, String str2) {
         // Check if lengths are equal
         if (str1.length() != str2.length()) {
             return false;

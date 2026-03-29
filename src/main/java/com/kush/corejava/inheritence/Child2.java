@@ -7,30 +7,31 @@ package com.kush.inheritence;
      That�s the reason binding for such methods is static.
  */
 
-class Parent2{
-	public static void show() {
-		System.out.println("Parent2 show..");
-	}
+class Parent2 {
+    public static void show() {
+        System.out.println("Parent2 show..");
+    }
 }
 
 public class Child2 extends Parent2 {
-	public static void show() {
-		System.out.println("Child2 show..");
-	}
-	public static void main(String[] args) {
-		Parent2 p=new Child2();
-		p.show();
-		
-		Parent2 p1=new Parent2();
-		p1.show();
-		
-		Child2 c=new Child2();
-		c.show();
-		
-	}
-	/*
-	* This is called Static binding.
-	 * We can't overide static,final,private method.
-	 * So it all happen in compile time.
-*/
+    public static void show() {
+        System.out.println("Child2 show..");
+    }
+
+    public static void main(String[] args) {
+        Parent2 p = new Child2();
+        p.show();
+
+        Parent2 p1 = new Parent2();
+        p1.show();
+
+        Child2 c = new Child2();
+        c.show();
+
+    }
+    /*
+     * This is called Static binding.
+     * We can't overide static,final,private method.
+     * So it all happen in compile time.
+     */
 }

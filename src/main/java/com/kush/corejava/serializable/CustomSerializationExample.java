@@ -1,4 +1,5 @@
 package com.kush.serializable;
+
 import java.io.*;
 
 class SerializedStudent implements Serializable {
@@ -41,26 +42,26 @@ class SerializedStudent implements Serializable {
 }
 
 public class CustomSerializationExample {
-	public static void main(String[] args) {
-		SerializedStudent[] students = { new SerializedStudent(1, "John", 80.0),
-				new SerializedStudent(2, "Alice", 70.0), new SerializedStudent(3, "Bob", 85.0) };
+    public static void main(String[] args) {
+        SerializedStudent[] students = {new SerializedStudent(1, "John", 80.0),
+                new SerializedStudent(2, "Alice", 70.0), new SerializedStudent(3, "Bob", 85.0)};
 
-		// Serialization
-		try (FileOutputStream fileOut = new FileOutputStream("students.ser");
-				ObjectOutputStream out = new ObjectOutputStream(fileOut)) {
-			for (SerializedStudent student : students) {
-				try {
-					out.writeObject(student);
-					System.out.println("Student with ID " + student.getId() + " serialized successfully.");
-				} catch (Exception e) {
-					e.printStackTrace();
-				}
-			}
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+        // Serialization
+        try (FileOutputStream fileOut = new FileOutputStream("students.ser");
+             ObjectOutputStream out = new ObjectOutputStream(fileOut)) {
+            for (SerializedStudent student : students) {
+                try {
+                    out.writeObject(student);
+                    System.out.println("Student with ID " + student.getId() + " serialized successfully.");
+                } catch (Exception e) {
+                    e.printStackTrace();
+                }
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
 
-		//Deserialization
+        //Deserialization
         try (FileInputStream fileIn = new FileInputStream("students.ser");
              ObjectInputStream in = new ObjectInputStream(fileIn)) {
             Object obj;
@@ -71,9 +72,9 @@ public class CustomSerializationExample {
                 }
             }
         } catch (EOFException e) {
-        	e.printStackTrace();
+            e.printStackTrace();
         } catch (IOException | ClassNotFoundException e) {
             e.printStackTrace();
         }
-	}
+    }
 }

@@ -1,4 +1,5 @@
 package com.kush.serializable;
+
 import java.io.*;
 
 class MyClass implements Serializable {
@@ -18,7 +19,7 @@ class MyClass implements Serializable {
 
 public class SerializationExample {
     public static void main(String[] args) {
-    	System.out.println("SerializationExample");
+        System.out.println("SerializationExample");
         MyClass object = new MyClass(1, "John");
 
         // Serialization
@@ -39,7 +40,7 @@ public class SerializationExample {
         } catch (IOException | ClassNotFoundException e) {
             e.printStackTrace();
         }
-        
+
         // Serialization
         File file = new File("object.ser");
         System.out.println("File location: " + file.getAbsolutePath());
